@@ -210,8 +210,16 @@
 
     .step-grid { display: grid; gap: 12px; grid-template-columns: 1fr; }
     @media (min-width: 800px) { .step-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; } }
-    .step-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
-    .step-num { font-family: inherit; font-weight: 800; font-size: 19px; color: var(--lav-deep); margin-bottom: 6px; }
+    .step-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: grid; grid-template-columns: auto 1fr; column-gap: 10px; row-gap: 6px; align-items: baseline; }
+    .step-num { font-family: inherit; font-weight: 800; font-size: 18px; color: var(--lav-deep); margin-bottom: 0; line-height: 1.2; }
+    .step-card h3 { font-size: 16.5px; margin-bottom: 0; line-height: 1.25; }
+    .step-card p { font-size: 14px; color: var(--muted); grid-column: 1 / -1; margin-top: 2px; }
+    @media (min-width: 800px) {
+      .step-card { display: block; padding: 20px 18px; }
+      .step-num { font-size: 19px; margin-bottom: 6px; }
+      .step-card h3 { font-size: 16px; margin-bottom: 6px; }
+      .step-card p { margin-top: 0; }
+    }
 
     .faq-list { display: grid; gap: 10px; }
     .faq-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; }
