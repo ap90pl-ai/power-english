@@ -386,11 +386,18 @@
     }
     .review-card h3 {
       margin: 0;
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 800;
-      line-height: 1.4;
+      line-height: 1.38;
       color: #1F2430;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
+    }
+    @media (min-width: 800px) {
+      .review-card h3 {
+        font-size: 15.5px;
+        letter-spacing: -0.035em;
+        white-space: nowrap;
+      }
     }
     .review-quote {
       margin: 0;
@@ -708,7 +715,7 @@
             <span class="review-badge">성인회화</span>
             <span class="review-meta">20대 직장인 (주 2회 30분)</span>
           </div>
-          <h3>문법·영작에서 스피킹으로, 여행에서 빛난 회화</h3>
+          <h3>문법·영작에서 스피킹, 여행에서 빛난 회화</h3>
           <p class="review-quote">"여행 전에 배운 덕분에 비행기에서 승무원분들과 영어로 훨씬 길게 대화했어요. 행복하고 기다려지는 영어 수업이라 매번 즐겁습니다!"</p>
           <button type="button" class="review-img-wrap" onclick="openImgModal('review_5.jpg', '성인회화 여행영어 후기 이미지')" aria-label="성인회화 여행영어 후기 이미지 크게 보기"><img src="review_5.jpg" alt="성인회화 여행영어 후기 이미지" loading="lazy" /></button>
           <p class="review-point"><strong>포인트 ·</strong> 프리토킹으로 말하기 자신감 상승</p>
